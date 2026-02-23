@@ -14,8 +14,8 @@ partitions = [
 
 total_size = 0
 
-for line in partitions:
-    parts = line.split(';')
+for part in partitions:
+    parts = part.split(';')
     if len(parts) >= 3:
         total_size += int(parts[2])
 
