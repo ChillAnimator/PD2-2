@@ -13,6 +13,6 @@ partitions = [
 ]
 
 print("Partition Labels:")
-for line in partitions:
-    label = line.split(';')[0]
+for part in partitions:
+    label = part.split(';')[0]
     print(label)
